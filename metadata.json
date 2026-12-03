@@ -1,0 +1,6 @@
+{
+  "name": "MATH ESCAPE – 디지털 수학 방탈출 플랫폼",
+  "description": "교사와 학생이 함께하는 게이미피케이션 기반 디지털 수학 방탈출 학습 플랫폼. QR코드 미션 스테이션, 인터랙티브 지오지브라 수학 도구, 실시간 모둠 대시보드를 제공합니다.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

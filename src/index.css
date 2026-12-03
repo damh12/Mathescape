@@ -1,0 +1,180 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@font-face {
+  font-family: 'DungGeunMo';
+  src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_six@1.2/DungGeunMo.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@layer base {
+  body {
+    font-family: 'Pretendard', 'Noto Sans KR', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: #0095ff;
+    color: #ffffff;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Pretendard', 'Noto Sans KR', system-ui, sans-serif;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+  }
+
+  code, pre, .font-mono {
+    font-family: 'JetBrains Mono', 'Pretendard', monospace;
+  }
+}
+
+/* Crisp readable UI bold class (replaces jagged small bitmap text across buttons/labels) */
+.font-pixel {
+  font-family: 'Pretendard', 'Noto Sans KR', system-ui, sans-serif;
+  font-weight: 800;
+  letter-spacing: -0.015em;
+}
+
+/* Dedicated retro pixel font ONLY for large display titles (e.g., Hero title / START) */
+.font-retro {
+  font-family: 'DungGeunMo', 'Press Start 2P', 'Pretendard', sans-serif;
+}
+
+/* Crisp yellow arcade headline with clean outer stroke & drop shadow (paint-order prevents stroke eating letters) */
+.pixel-hero-title {
+  font-family: 'Pretendard', 'Noto Sans KR', sans-serif;
+  font-weight: 900;
+  color: #fde047;
+  paint-order: stroke fill;
+  -webkit-text-stroke: 4px #14111d;
+  text-shadow: 0 4px 0 #14111d;
+  letter-spacing: -0.02em;
+}
+
+/* Large Slide-1 retro pixel hero variant */
+.pixel-hero-retro {
+  font-family: 'DungGeunMo', 'Press Start 2P', sans-serif;
+  color: #fde047;
+  paint-order: stroke fill;
+  -webkit-text-stroke: 6px #14111d;
+  text-shadow: 0 5px 0 #14111d;
+}
+
+.pixel-subtitle-outline {
+  font-family: 'Pretendard', 'Noto Sans KR', sans-serif;
+  font-weight: 800;
+  color: #ffffff;
+  paint-order: stroke fill;
+  -webkit-text-stroke: 3px #14111d;
+  text-shadow: 0 2px 0 #14111d;
+}
+
+/* Starry midnight indigo arcade monitor background */
+.arcade-starfield {
+  background-color: #211e30;
+  background-image:
+    radial-gradient(2px 2px at 8% 18%, rgba(255, 255, 255, 0.28) 100%, transparent),
+    radial-gradient(2px 2px at 22% 64%, rgba(253, 224, 71, 0.35) 100%, transparent),
+    radial-gradient(2px 2px at 36% 24%, rgba(255, 255, 255, 0.2) 100%, transparent),
+    radial-gradient(2px 2px at 54% 14%, rgba(255, 255, 255, 0.25) 100%, transparent),
+    radial-gradient(2px 2px at 69% 71%, rgba(253, 224, 71, 0.3) 100%, transparent),
+    radial-gradient(2px 2px at 82% 29%, rgba(255, 255, 255, 0.25) 100%, transparent),
+    radial-gradient(2px 2px at 91% 56%, rgba(255, 255, 255, 0.22) 100%, transparent),
+    radial-gradient(2px 2px at 14% 78%, rgba(253, 224, 71, 0.25) 100%, transparent),
+    radial-gradient(2px 2px at 76% 42%, rgba(253, 224, 71, 0.3) 100%, transparent);
+}
+
+/* Crisp 3D Arcade Buttons */
+.pixel-btn-red {
+  background-color: #ef4444;
+  color: #ffffff;
+  border: 3px solid #14111d;
+  text-shadow: 0 1px 0 rgba(20, 17, 29, 0.5);
+  box-shadow:
+    inset 0 3px 0 #fca5a5,
+    inset 0 -4px 0 #b91c1c,
+    0 4px 0 #14111d;
+  transition: transform 0.12s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.12s;
+}
+.pixel-btn-red:hover {
+  background-color: #f87171;
+  transform: translateY(-1px);
+}
+.pixel-btn-red:active {
+  transform: translateY(3px);
+  box-shadow:
+    inset 0 2px 0 #fca5a5,
+    0 1px 0 #14111d;
+}
+
+.pixel-btn-yellow {
+  background-color: #fde047;
+  color: #14111d;
+  border: 3px solid #14111d;
+  box-shadow:
+    inset 0 3px 0 #fef9c3,
+    inset 0 -4px 0 #ca8a04,
+    0 4px 0 #14111d;
+  transition: transform 0.12s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.12s;
+}
+.pixel-btn-yellow:hover {
+  background-color: #fef08a;
+  transform: translateY(-1px);
+}
+.pixel-btn-yellow:active {
+  transform: translateY(3px);
+  box-shadow:
+    inset 0 2px 0 #fef9c3,
+    0 1px 0 #14111d;
+}
+
+.pixel-btn-blue {
+  background-color: #2563eb;
+  color: #ffffff;
+  border: 3px solid #14111d;
+  text-shadow: 0 1px 0 rgba(20, 17, 29, 0.5);
+  box-shadow:
+    inset 0 3px 0 #93c5fd,
+    inset 0 -4px 0 #1d4ed8,
+    0 4px 0 #14111d;
+  transition: transform 0.12s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.12s;
+}
+.pixel-btn-blue:hover {
+  background-color: #3b82f6;
+  transform: translateY(-1px);
+}
+.pixel-btn-blue:active {
+  transform: translateY(3px);
+  box-shadow:
+    inset 0 2px 0 #93c5fd,
+    0 1px 0 #14111d;
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #1b1829;
+}
+::-webkit-scrollbar-thumb {
+  background: #fde047;
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #facc15;
+}
+
+@media print {
+  body {
+    background: white !important;
+    color: black !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+}
