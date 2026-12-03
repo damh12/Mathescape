@@ -237,10 +237,7 @@ export const InlineSolutionPad: React.FC<InlineSolutionPadProps> = ({
       {/* Arcade Toolbar Header */}
       <div className="px-3 py-1.5 bg-[#262335] border-b-2 border-[#4c4668] flex flex-wrap items-center justify-between gap-2 shrink-0">
         <div className="flex items-center gap-2">
-          <span className="flex items-center gap-1.5 text-sm sm:text-base font-extrabold text-[#fde047]">
-            <PenTool className="w-4 h-4 text-[#fde047]" />
-            풀이과정 그림판
-          </span>
+          <PenTool className="w-4 h-4 text-[#fde047] shrink-0" />
           {isSubmitted ? (
             <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-xs font-extrabold bg-emerald-950 text-emerald-300 border border-emerald-500">
               <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400" />
